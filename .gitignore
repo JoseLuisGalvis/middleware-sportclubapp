@@ -1,0 +1,28 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno — NUNCA subir al repo
+.env
+
+# Logs (usás Winston, carpeta logs/)
+logs/
+*.log
+
+# Cobertura de tests
+coverage/
+
+# Directorio de build (si agregás uno futuro)
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Misc
+npm-debug.log*
